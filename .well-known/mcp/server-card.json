@@ -1,0 +1,17 @@
+{
+  "name": "hapanapro",
+  "version": "1.0.0",
+  "description": "Kawasan yang memadukan panorama pegunungan dan kebun durian produktif di Tanjungsari, Kabupaten Bogor.",
+  "serverInfo": {
+    "name": "hapanapro",
+    "version": "1.0.0"
+  },
+  "transport": {
+    "type": "streamable-http",
+    "endpoint": "/mcp.php"
+  },
+  "url": "https://harmonipanoramaproduktif.com/mcp.php",
+  "capabilities": {
+    "tools": {}
+  }
+}

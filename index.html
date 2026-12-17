@@ -72,6 +72,90 @@
     <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
     <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png" />
     <link rel="manifest" href="/site.webmanifest" />
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "Organization",
+            "@id": "https://harmonipanoramaproduktif.com/#org",
+            "name": "Harmoni Panorama Produktif",
+            "alternateName": "HAPANAPRO",
+            "url": "https://harmonipanoramaproduktif.com/",
+            "logo": "https://harmonipanoramaproduktif.com/assets/images/branding/logo-hapanapro.svg",
+            "description": "Kawasan yang memadukan panorama pegunungan dan kebun durian produktif di Tanjungsari, Kabupaten Bogor.",
+            "telephone": "+628211999881",
+            "address": {
+              "@type": "PostalAddress",
+              "streetAddress": "Sukarasa, Kecamatan Tanjungsari",
+              "addressLocality": "Kabupaten Bogor",
+              "addressRegion": "Jawa Barat",
+              "addressCountry": "ID"
+            },
+            "sameAs": [
+              "https://www.facebook.com/official.harmonigrupindonesia",
+              "https://www.instagram.com/harmonigrup.indonesia/",
+              "https://www.tiktok.com/@harmonigrup.indonesia",
+              "https://www.youtube.com/@harmonigrup.indonesia"
+            ],
+            "contactPoint": {
+              "@type": "ContactPoint",
+              "telephone": "+628211999881",
+              "contactType": "sales",
+              "availableLanguage": "id"
+            },
+            "parentOrganization": {
+              "@type": "Organization",
+              "name": "PT Harmoni Grup Indonesia",
+              "sameAs": [
+                "https://www.facebook.com/official.harmonigrupindonesia",
+                "https://www.instagram.com/harmonigrup.indonesia/",
+                "https://www.tiktok.com/@harmonigrup.indonesia",
+                "https://www.youtube.com/@harmonigrup.indonesia"
+              ]
+            }
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://harmonipanoramaproduktif.com/#website",
+            "url": "https://harmonipanoramaproduktif.com/",
+            "name": "HAPANAPRO",
+            "inLanguage": "id-ID",
+            "publisher": {
+              "@id": "https://harmonipanoramaproduktif.com/#org"
+            }
+          },
+          {
+            "@type": "WebPage",
+            "@id": "https://harmonipanoramaproduktif.com/#webpage",
+            "url": "https://harmonipanoramaproduktif.com/",
+            "name": "Harmoni Panorama Produktif",
+            "isPartOf": {
+              "@id": "https://harmonipanoramaproduktif.com/#website"
+            },
+            "about": {
+              "@id": "https://harmonipanoramaproduktif.com/#kawasan"
+            }
+          },
+          {
+            "@type": "Place",
+            "@id": "https://harmonipanoramaproduktif.com/#kawasan",
+            "name": "Kawasan HAPANAPRO",
+            "description": "Kawasan yang memadukan panorama pegunungan dan kebun durian produktif di Tanjungsari, Kabupaten Bogor.",
+            "address": {
+              "@type": "PostalAddress",
+              "streetAddress": "Sukarasa, Kecamatan Tanjungsari",
+              "addressLocality": "Kabupaten Bogor",
+              "addressRegion": "Jawa Barat",
+              "addressCountry": "ID"
+            }
+          }
+        ]
+      }
+    </script>
+    <link rel="alternate" type="text/markdown" href="/index.md" />
+    <script src="/assets/js/webmcp.js" defer></script>
   </head>
 
   <body class="bg-brand-cream font-body text-brand-text antialiased">
@@ -500,7 +584,7 @@
           <!-- BACKGROUND IMAGE -->
 
           <img
-            src="./assets/images/panorama/panorama-section.webp"
+            src="https://hapanapro.com/assets/img/og-image.webp"
             alt="Panorama pegunungan hijau dan kawasan kebun produktif HAPANAPRO"
             width="1600"
             height="600"
@@ -890,7 +974,7 @@
                 class="group relative aspect-[16/9] overflow-hidden rounded-xl bg-brand-primary/10 sm:aspect-[4/3] xl:aspect-[16/9]"
               >
                 <img
-                  src="./assets/images/gallery/panorama-1.webp"
+                  src="https://hapanapro.com/assets/img/hero-1.webp"
                   alt="Panorama pegunungan dan lembah HAPANAPRO"
                   width="1000"
                   height="650"
@@ -905,7 +989,7 @@
                 class="group relative aspect-[16/9] overflow-hidden rounded-xl bg-brand-primary/10 sm:aspect-[4/3] xl:aspect-[16/9]"
               >
                 <img
-                  src="./assets/images/gallery/panorama-2.webp"
+                  src="https://hapanapro.com/assets/img/hero-11.webp"
                   alt="Pemandangan pegunungan dari kawasan HAPANAPRO"
                   width="1000"
                   height="650"
@@ -920,7 +1004,7 @@
                 class="group relative aspect-[16/9] overflow-hidden rounded-xl bg-brand-primary/10 sm:aspect-[4/3] xl:aspect-[16/9]"
               >
                 <img
-                  src="./assets/images/gallery/panorama-3.webp"
+                  src="https://hapanapro.com/assets/img/hero-15.webp"
                   alt="Hamparan pepohonan hijau dan panorama alam"
                   width="1000"
                   height="650"
@@ -935,7 +1019,7 @@
                 class="group relative aspect-[16/9] overflow-hidden rounded-xl bg-brand-primary/10 sm:aspect-[4/3] xl:aspect-[16/9]"
               >
                 <img
-                  src="./assets/images/gallery/panorama-4.webp"
+                  src="https://hapanapro.com/assets/img/hero-20.webp"
                   alt="Suasana kebun dan lingkungan hijau HAPANAPRO"
                   width="1000"
                   height="650"
@@ -1150,6 +1234,12 @@
           </a>
         </div>
       </div>
+      <nav aria-label="Informasi" class="flex flex-wrap items-center justify-center gap-4 border-t border-brand-primary/30 bg-brand-primary px-6 py-5 text-sm text-white">
+        <a href="/tentang.html">Tentang Kami</a>
+        <a href="/kontak.html">Kontak</a>
+        <a href="/syarat-ketentuan.html">Syarat &amp; Ketentuan</a>
+        <a href="tel:+628211999881">+62 821-1999-881</a>
+      </nav>
 
       <!-- Copyright -->
       <div

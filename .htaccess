@@ -1,0 +1,14 @@
+AddType text/markdown .md
+AddCharset utf-8 .md .txt
+<IfModule mod_rewrite.c>
+RewriteEngine On
+RewriteCond %{HTTP:Accept} text/markdown
+RewriteRule ^(index\.html)?$ index.md [L]
+</IfModule>
+<IfModule mod_headers.c>
+<FilesMatch "^(index\.(html|md))$">
+Header add Link "</llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+Header add Link "</index.md>; rel=\"alternate\"; type=\"text/markdown\""
+Header append Vary Accept
+</FilesMatch>
+</IfModule>
